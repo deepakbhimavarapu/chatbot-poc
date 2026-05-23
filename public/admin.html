@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Negotiation Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  </script>
+</head>
+<body>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="app-logo">
+      <span>🤝</span> NegBot Admin Console
+    </div>
+    <div class="header-actions" style="display: flex; align-items: center; gap: 12px;">
+      <button id="themeToggle" class="btn btn-secondary" style="padding: 0.6rem; border-radius: 50%; font-size: 1.1rem; line-height: 1;" title="Toggle Light/Dark Mode">
+        🌙
+      </button>
+      <a href="/" class="btn btn-secondary">Student Portal</a>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-container">
+    <div class="admin-grid">
+      
+      <!-- Left Column: Create Simulation Form -->
+      <section class="admin-card glass">
+        <h2 class="admin-title">Create Simulation Scenario</h2>
+        <form id="createSimForm">
+          <div class="form-group">
+            <label for="simName">Simulation Title</label>
+            <input type="text" id="simName" placeholder="e.g., Module 1 - Distributive Negotiation" required>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label for="botName">AI Bot Persona Name</label>
+              <input type="text" id="botName" placeholder="e.g., Kim Singh" required>
+            </div>
+            <div class="form-group">
+              <label for="botSubtitle">AI Bot Subtitle/Role</label>
+              <input type="text" id="botSubtitle" placeholder="e.g., Director of Purchasing" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="userName">Student Persona Name</label>
+            <input type="text" id="userName" placeholder="e.g., Andy Lee" required>
+          </div>
+
+          <div class="form-group">
+            <label for="greeting">Opening Greeting Message</label>
+            <textarea id="greeting" placeholder="The first sentence the AI bot speaks to initiate the conversation..." required style="min-height: 80px;"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="systemPrompt">Agent Goal & Roleplay Guidelines</label>
+            <textarea id="systemPrompt" placeholder="Describe the AI's objectives, reservation prices, confidential limits, and negotiation style..." required style="min-height: 180px;"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="evaluationCriteria">Instructor Evaluation Criteria (Optional)</label>
+            <textarea id="evaluationCriteria" placeholder="List specific targets to evaluate (e.g. grading scale, key parameters to check)..." style="min-height: 80px;"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Create Simulation</button>
+        </form>
+      </section>
+
+      <!-- Right Column: Existing Simulations List -->
+      <section class="admin-card glass" style="display: flex; flex-direction: column;">
+        <h2 class="admin-title">Active Simulation Scenarios</h2>
+        <div id="simulationsList" class="sim-list" style="flex: 1; overflow-y: auto; max-height: 600px;">
+          <!-- Loaded dynamically -->
+          <p style="color: var(--text-secondary); text-align: center; margin: 2rem 0;">Loading simulations...</p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Bottom Section: Student Submissions & Reports -->
+    <section class="admin-card glass" style="margin-top: 2rem;">
+      <h2 class="admin-title">Student Negotiation Reports</h2>
+      <div style="overflow-x: auto; width: 100%;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; margin-top: 10px;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--border-color); color: var(--text-secondary);">
+              <th style="padding: 12px 8px;">Student</th>
+              <th style="padding: 12px 8px;">Simulation</th>
+              <th style="padding: 12px 8px;">Status</th>
+              <th style="padding: 12px 8px;">Grade</th>
+              <th style="padding: 12px 8px;">Score</th>
+              <th style="padding: 12px 8px; text-align: right;">Action</th>
+            </tr>
+          </thead>
+          <tbody id="studentReportsList">
+            <!-- Loaded dynamically -->
+            <tr>
+              <td colspan="6" style="color: var(--text-secondary); text-align: center; padding: 2rem;">No student attempts logged yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Report Evaluation Modal -->
+  <div id="reportOverlay" class="report-overlay">
+    <div class="report-card glass">
+      <div class="report-header">
+        <div>
+          <h2 id="reportSimName">Scenario Evaluation</h2>
+          <p id="reportStudentMeta" style="color: var(--text-secondary); margin-top: 4px; font-size: 0.9rem;"></p>
+        </div>
+        <div id="reportScore" class="score-badge">A (92)</div>
+      </div>
+
+      <div class="report-tabs">
+        <button class="tab-btn active" onclick="switchTab(event, 'summaryTab')">Summary</button>
+        <button class="tab-btn" onclick="switchTab(event, 'feedbackTab')">Strengths & Improvements</button>
+        <button class="tab-btn" onclick="switchTab(event, 'concessionsTab')">Concessions</button>
+        <button class="tab-btn" onclick="switchTab(event, 'detailsTab')">Deal Details</button>
+        <button class="tab-btn" onclick="switchTab(event, 'transcriptTab')">Chat Transcript</button>
+      </div>
+
+      <div id="summaryTab" class="tab-content active">
+        <p id="evalSummary">Summary goes here...</p>
+      </div>
+
+      <div id="feedbackTab" class="tab-content">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+          <div>
+            <h3 style="color: var(--success-color); font-size: 1.05rem; margin-bottom: 8px;">Demonstrated Strengths</h3>
+            <div id="evalStrengths" class="report-list"></div>
+          </div>
+          <div>
+            <h3 style="color: var(--danger-color); font-size: 1.05rem; margin-bottom: 8px;">Areas for Improvement</h3>
+            <div id="evalWeaknesses" class="report-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="concessionsTab" class="tab-content">
+        <p id="evalConcessions">Concession analysis...</p>
+      </div>
+
+      <div id="detailsTab" class="tab-content">
+        <p id="evalDetails">Deal details...</p>
+      </div>
+
+      <div id="transcriptTab" class="tab-content">
+        <div id="evalTranscript" class="report-transcript">
+          <!-- Loaded dynamically -->
+        </div>
+      </div>
+
+      <div style="margin-top: 2rem; display: flex; justify-content: flex-end; gap: 12px; border-top: 1px solid var(--border-color); padding-top: 1.25rem;">
+        <button class="btn btn-secondary" onclick="closeReport()">Close Report</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="toast">Link copied to clipboard!</div>
+
+  <script src="admin-script.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>

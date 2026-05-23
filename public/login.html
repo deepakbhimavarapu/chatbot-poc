@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration - NegBot</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  </script>
+</head>
+<body>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="app-logo">
+      <span>🤝</span> NegBot Simulation
+    </div>
+    <div class="header-actions" style="display: flex; align-items: center; gap: 12px;">
+      <button id="themeToggle" class="btn btn-secondary" style="padding: 0.6rem; border-radius: 50%; font-size: 1.1rem; line-height: 1;" title="Toggle Light/Dark Mode">
+        🌙
+      </button>
+      <a href="/admin.html" class="btn btn-secondary">Admin Console</a>
+    </div>
+  </header>
+
+  <!-- Login Main Content -->
+  <div class="login-wrapper">
+    <div class="login-card glass">
+      <h2 id="scenarioTitle">Start Negotiation</h2>
+      <p id="scenarioSub">Please enter your details to initialize your negotiation attempt.</p>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="studentName">Your Name (Student)</label>
+          <input type="text" id="studentName" placeholder="e.g., Alice Smith" required>
+        </div>
+
+        <div style="margin-top: 15px; margin-bottom: 15px; padding: 12px; background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.2); border-radius: 8px; text-align: left; font-size: 0.9rem;">
+          💡 <strong>Roleplay Instruction:</strong> Enter your real name for logs. Once inside the chat, you must negotiate in character acting as <strong><span id="personaName" style="color: var(--accent-color);">the student persona</span></strong>.
+        </div>
+
+        <a id="pdfButton" href="#" target="_blank" class="btn btn-secondary" style="width: 100%; margin-bottom: 15px; text-decoration: none; display: none; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box;">
+          📖 View Role Instructions (PDF)
+        </a>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+          Enter Chat Portal
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const simId = urlParams.get('sim');
+
+      if (!simId) {
+        alert('No simulation scenario specified. Redirecting to home.');
+        window.location.href = '/';
+        return;
+      }
+
+      // Fetch simulation info to customize the login card header
+      try {
+        const response = await fetch(`/api/simulations/${simId}`);
+        if (response.ok) {
+          const sim = await response.json();
+          document.getElementById('scenarioTitle').innerText = sim.name;
+          document.getElementById('scenarioSub').innerText = `Roleplay: You will negotiate with "${sim.botName}".`;
+          document.getElementById('personaName').innerText = sim.userName;
+
+          if (sim.pdfPath) {
+            const pdfBtn = document.getElementById('pdfButton');
+            pdfBtn.href = sim.pdfPath;
+            pdfBtn.style.display = 'inline-flex';
+          }
+        }
+      } catch (error) {
+        console.error('Error fetching simulation metadata:', error);
+      }
+
+      const form = document.getElementById('loginForm');
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const studentName = document.getElementById('studentName').value.trim();
+
+        try {
+          const res = await fetch('/api/sessions/start', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+              simId,
+              studentName
+            })
+          });
+
+          if (!res.ok) {
+            const data = await res.json();
+            throw new Error(data.error || 'Failed to start negotiation session.');
+          }
+
+          const session = await res.json();
+          // Store session details in sessionStorage
+          sessionStorage.setItem('sessionId', session.id);
+          
+          // Redirect to play screen with session identifier
+          window.location.href = `/play.html?session=${session.id}`;
+        } catch (error) {
+          console.error(error);
+          alert('Error initializing session: ' + error.message);
+        }
+      });
+    });
+  </script>
+  <script src="theme.js"></script>
+</body>
+</html>

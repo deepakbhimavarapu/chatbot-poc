@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NegBot - AI Negotiation Roleplay Platform</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light-theme');
+    }
+  </script>
+  <style>
+    .hero-section {
+      text-align: center;
+      padding: 4rem 2rem;
+      margin-bottom: 2.5rem;
+      position: relative;
+    }
+    
+    .hero-title {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto 2rem auto;
+      line-height: 1.6;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-bottom: 4rem;
+    }
+
+    .feature-card {
+      padding: 2rem;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-color);
+    }
+
+    .feature-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      position: relative;
+    }
+
+    .simulations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+    }
+
+    .sim-card {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+
+    .sim-card:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(99, 102, 241, 0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="app-logo">
+      <span>🤝</span> NegBot Portal
+    </div>
+    <div class="header-actions" style="display: flex; align-items: center; gap: 12px;">
+      <button id="themeToggle" class="btn btn-secondary" style="padding: 0.6rem; border-radius: 50%; font-size: 1.1rem; line-height: 1;" title="Toggle Light/Dark Mode">
+        🌙
+      </button>
+      <a href="/admin.html" class="btn btn-primary">Instructor Console</a>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-container">
+    
+    <!-- Hero Section -->
+    <section class="hero-section glass">
+      <h1 class="hero-title">Master the Art of Negotiation</h1>
+      <p class="hero-subtitle">
+        Engage in realistic roleplay simulations with advanced AI counterparts. Get evaluated instantly with professional concession and strategy scorecards.
+      </p>
+      <div>
+        <a href="/admin.html" class="btn btn-primary" style="font-size: 1.1rem; padding: 0.8rem 1.8rem;">
+          Configure Scenarios &rarr;
+        </a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features-grid">
+      <div class="feature-card glass">
+        <div class="feature-icon">🤖</div>
+        <h3 style="margin-bottom: 8px;">Adaptive AI Opponents</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem;">Negotiate with AI agents programmatically configured with strict walk-away prices and specific goals.</p>
+      </div>
+
+      <div class="feature-card glass">
+        <div class="feature-icon">📊</div>
+        <h3 style="margin-bottom: 8px;">Detailed Scorecards</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem;">Receive automated reviews detailing strengths, tactical improvements, and concession pattern behavior.</p>
+      </div>
+
+      <div class="feature-card glass">
+        <div class="feature-icon">🎒</div>
+        <h3 style="margin-bottom: 8px;">Designed for Classrooms</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem;">Instructors can copy student invitations, trace history, and export aggregate performance grades easily.</p>
+      </div>
+    </section>
+
+    <!-- Active Simulations -->
+    <h2 class="section-title">Available Negotiation Simulations</h2>
+    <div id="simList" class="simulations-grid">
+      <!-- Loaded dynamically -->
+      <div class="glass" style="grid-column: 1 / -1; padding: 3rem; text-align: center; color: var(--text-secondary);">
+        Fetching scenarios...
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      const container = document.getElementById('simList');
+
+      try {
+        const res = await fetch('/api/simulations');
+        if (!res.ok) throw new Error('Could not fetch simulations.');
+        const simulations = await res.json();
+
+        if (simulations.length === 0) {
+          container.innerHTML = `
+            <div class="glass" style="grid-column: 1 / -1; padding: 4rem; text-align: center;">
+              <p style="color: var(--text-secondary); font-size: 1.1rem; margin-bottom: 1.5rem;">
+                No active simulations are configured on this server yet.
+              </p>
+              <a href="/admin.html" class="btn btn-primary">Create First Scenario</a>
+            </div>
+          `;
+          return;
+        }
+
+        container.innerHTML = simulations.map(sim => `
+          <div class="sim-card glass">
+            <div>
+              <h3 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 8px; color: var(--text-primary);">${escapeHtml(sim.name)}</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 12px;">
+                You will roleplay as <strong>${escapeHtml(sim.userName)}</strong> to negotiate with AI character <strong>${escapeHtml(sim.botName)}</strong> (${escapeHtml(sim.botSubtitle || 'No subtitle')}).
+              </p>
+            </div>
+            <div style="margin-top: 1.5rem; display: flex; justify-content: flex-end;">
+              <a href="/login.html?sim=${sim.id}" class="btn btn-secondary" style="width: 100%; border-color: var(--accent-color); color: var(--text-primary);">
+                Start Negotiation &rarr;
+              </a>
+            </div>
+          </div>
+        `).join('');
+
+      } catch (error) {
+        console.error(error);
+        container.innerHTML = `
+          <div class="glass" style="grid-column: 1 / -1; padding: 3rem; text-align: center; color: var(--danger-color);">
+            Failed to load active simulations: ${error.message}
+          </div>
+        `;
+      }
+    });
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+  </script>
+  <script src="theme.js"></script>
+</body>
+</html>

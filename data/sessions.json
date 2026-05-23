@@ -1,0 +1,688 @@
+[
+  {
+    "id": "sess_1779445602519",
+    "simId": "sim_biotech_buyer",
+    "studentName": "Rahul Gupta",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Kim, thank you for meeting with me today. As sales director of Biotech, I am excited about the possibility of Naturally Cotton acquiring our new manufacturing technology for the AG2 enzyme. We believe this process is highly scalable and will bring immense value. Let's discuss how we might structure a deal for this technology transfer.",
+        "timestamp": "2026-05-22T10:26:42.519Z"
+      },
+      {
+        "role": "user",
+        "text": "Hi Andy, thanks for meeting. We are interested in the AG2 enzyme process. I would like to propose a price of £1,200,000 paid immediately upfront.",
+        "timestamp": "2026-05-22T10:26:42.523Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you, Kim, that's a very solid opening offer, and I particularly appreciate the proposal for immediate upfront payment. It's certainly a strong foundation for our discussion.\n\nHowever, based on the significant competitive advantages and long-term cost efficiencies our AG2 enzyme process offers, we believe its value for Naturally Cotton is considerably higher. This technology isn't just an incremental improvement; it's a proven breakthrough that will drastically reduce your manufacturing costs and provide unparalleled scalability within a mere three months. Our substantial investment in years of cutting-edge R&D has created a process that will truly safeguard and expand your market position.\n\nConsidering these factors, we are looking for a figure closer to **£2,000,000** for the exclusive rights to this technology.",
+        "timestamp": "2026-05-22T10:26:51.587Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "C+",
+      "overallScore": 70,
+      "summary": "Rahul (as Kim Singh) initiated the negotiation with a reasonable anchor of £1,200,000, which was above the opponent's reservation price. However, the student immediately offered a valuable concession of immediate upfront payment without requesting anything in return, thereby missing an opportunity to leverage this term. The negotiation is still in its early stages, and value discovery has not yet begun.",
+      "strengths": [
+        "Anchored first with a plausible initial offer (£1,200,000)",
+        "Opening offer was above the opponent's stated reservation price (£1,000,000)"
+      ],
+      "weaknesses": [
+        "Gave away the preferred payment term (immediate upfront) without being asked or securing a reciprocal concession",
+        "Did not attempt to discover the opponent's underlying constraints (development costs, funding needs) or BATNA (Enzymatics' offer)",
+        "Missed the opportunity to propose spreading payments over two years, which could have been favorable to Kim Singh and used as a bargaining chip"
+      ],
+      "concessionPatternAnalysis": "The negotiation is in its very early stages. Kim Singh made an initial offer, and Andy Lee responded with a counter-offer. Kim Singh has not yet made any concessions, so a concession pattern cannot be analyzed at this point.",
+      "agreementDetails": "No agreement was reached. Kim Singh offered £1,200,000 for the technology, and Andy Lee countered with £2,000,000."
+    },
+    "createdAt": "2026-05-22T10:26:42.520Z",
+    "closedAt": "2026-05-22T10:27:00.199Z"
+  },
+  {
+    "id": "sess_1779445620206",
+    "simId": "sim_biotech_seller",
+    "studentName": "Sarah Jenkins",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Andy, thank you for meeting with me today. As you know, we at Naturally Cotton are very interested in acquiring Biotech's new manufacturing technology for the AG2 enzyme. I am looking forward to our discussion and hoping we can reach a mutually beneficial agreement. Let's get started—what are your thoughts on how we should begin?",
+        "timestamp": "2026-05-22T10:27:00.206Z"
+      },
+      {
+        "role": "user",
+        "text": "Hello Kim, I'm glad we're discussing this. We are looking for £1,800,000 for this transfer to cover our research needs. What are your thoughts on this?",
+        "timestamp": "2026-05-22T10:27:00.210Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, I appreciate you sharing your initial figure. £1,800,000 is certainly a substantial investment, and I must admit, it's a bit higher than what we had in mind for this technology.\n\nLast year, for a similar, albeit slightly different, enzyme manufacturing process, we were able to acquire the necessary technology for around £760,000. While I understand the AG2 enzyme technology is cutting-edge, that figure sets a benchmark for us internally regarding technology transfers.\n\nConsidering that context, we were thinking of a figure significantly lower, perhaps in the region of £850,000 to acquire the full rights. We are also open to discussing a payment structure that could be beneficial for both companies, potentially spreading payments over two years to ease the immediate capital outlay.\n\nWhat are your thoughts on a figure that aligns more closely with our previous experiences and our current budget constraints, while still recognizing the value of your innovation?",
+        "timestamp": "2026-05-22T10:27:05.281Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "A-",
+      "overallScore": 85,
+      "summary": "Andy made a strong opening anchor at £1.8 million, effectively setting a high initial benchmark for the negotiation. However, Kim immediately countered with a much lower offer referencing previous deals, putting pressure on Andy to defend his anchor in the next turn.",
+      "strengths": [
+        "Strong opening anchor (£1.8 million), placing the negotiation well above the opponent's initial expectations.",
+        "Did not reveal reservation price."
+      ],
+      "weaknesses": [
+        "Did not immediately re-anchor or strongly counter Kim's aggressive counter-anchor and reference to a significantly lower historical price point.",
+        "Did not proactively introduce payment terms as a potential value lever, allowing the opponent to frame this aspect first.",
+        "Could have immediately probed Kim's rationale or budget for their significantly lower offer."
+      ],
+      "concessionPatternAnalysis": "No concessions have been made by the student (Andy Lee) in this initial exchange.",
+      "agreementDetails": "No agreement was reached in this segment of the negotiation. The parties have exchanged initial anchors and counter-anchors."
+    },
+    "createdAt": "2026-05-22T10:27:00.206Z",
+    "closedAt": "2026-05-22T10:27:14.448Z"
+  },
+  {
+    "id": "sess_1779445634458",
+    "simId": "sim_mlh_seller",
+    "studentName": "Amit Patel",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Nitish, thank you for meeting. Sharma Infra is very interested in bidding as a subcontractor for the 1000 km stretch of the MLH-II Multi-Lane Highway. Since we have a strong track record in this region, we believe we are the ideal partner to construct it on time. Let's discuss the price per km and the contract terms.",
+        "timestamp": "2026-05-22T10:27:14.458Z"
+      },
+      {
+        "role": "user",
+        "text": "Prakash, RL Builders is looking to construct the 1000 km stretch for 65 lakhs per km. We expect Design Configuration C and a payment structure with 40% upfront.",
+        "timestamp": "2026-05-22T10:27:14.462Z"
+      },
+      {
+        "role": "model",
+        "text": "Nitish, thank you for sharing R.L. Builders' initial proposal. I appreciate the clarity. However, I must be frank – the terms you've outlined, particularly the price per km and the upfront payment structure, are quite a distance from what we at Sharma Infra were anticipating.\n\nA price of 65 lakhs per km, coupled with a 40% upfront payment, makes this project extremely challenging for us given our current financial models and the capital allocation required. We've been through a tough few years, and while we are eager to rebuild our market share, we need this project to be mutually beneficial and sustainable for us.\n\nRegarding the design configuration, Design C gives us very little flexibility. As you know, land acquisition, especially in Uttar Pradesh and Uttarakhand, is becoming prohibitively expensive due and highly speculative. To truly deliver value and avoid costly delays, we would need significantly more autonomy. We are pushing for **Design Configuration E** or at the very least, **Design D**. This would allow us to optimize the exact placement of ramps, flyovers, and underpasses, significantly reducing land purchase costs and mitigating potential legal hurdles that could otherwise balloon the project budget and timeline for both our companies.\n\nFurthermore, on the payment structure, with respect, I believe R.L. Builders is facing some liquidity needs, and a large upfront payment from us might not be the most strategic move for you right now, let alone for us. Sharma Infra is prepared to commit fully to this project, but we'd prefer a payment schedule that reflects a true partnership. We envision zero payment upfront, with payments spread evenly over a **full five-year period**. This would provide significant financial flexibility for both parties and ensure our capital is deployed efficiently throughout the construction phase.\n\nWe are truly committed to the MLH-II project, Nitish. A successful execution here could also pave the way for future collaborations, perhaps even on the upcoming freight corridor deal, which we believe could be worth at least 20 lakhs/km to us if we establish a strong working relationship now.\n\nSo, while we value your offer, we need to see substantial movement on all these fronts to make this a viable and profitable venture for Sharma Infra. We need to work towards a lower price, much greater design flexibility, and a payment schedule that aligns with long-term partnership rather than immediate capital outlay.",
+        "timestamp": "2026-05-22T10:27:24.385Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "A-",
+      "overallScore": 88,
+      "summary": "The student initiated the negotiation with a well-structured and ambitious opening offer, clearly stating their preferred terms for price, design configuration, and payment. This established a strong anchor for R.L. Builders' position across all key variables. The student is now positioned to respond to a very aggressive counter-offer from the opponent.",
+      "strengths": [
+        "Established a strong initial anchor on price (65 lakhs/km), well above their reservation price.",
+        "Held firm on their preferred Design Configuration C, avoiding costly deviations for their company.",
+        "Proposed a significant upfront payment (40%), which is a favorable term for R.L. Builders' cash flow.",
+        "Clear and concise communication of their opening demands without hesitation."
+      ],
+      "weaknesses": [
+        "The transcript only shows the opening, so active listening or responsive strategy has not yet been demonstrated.",
+        "Did not provide specific justifications or value propositions for their initial demands beyond stating them, which could have strengthened their anchor.",
+        "Did not preemptively address potential opponent concerns or link their offer to market conditions or their own BATNA."
+      ],
+      "concessionPatternAnalysis": "The student has not yet made any concessions. Their initial statement served as an opening offer, setting a high anchor on all key terms. No requests for reciprocity have been made as the student has not yet reacted to the opponent's counter.",
+      "agreementDetails": "No agreement has been reached. The student (Nitish Reddy) presented R.L. Builders' initial offer (65 lakhs/km, Design C, 40% upfront payment). The opponent (Prakash Sharma) responded with a counter-offer requesting a lower price, Design Configuration E or D, and zero upfront payment spread over five years, while also mentioning a future collaboration opportunity."
+    },
+    "createdAt": "2026-05-22T10:27:14.458Z",
+    "closedAt": "2026-05-22T10:27:33.923Z"
+  },
+  {
+    "id": "sess_1779445653936",
+    "simId": "sim_mlh_buyer",
+    "studentName": "Elena Rostova",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Prakash, thank you for coming. We at R.L. Builders are looking for a reliable subcontractor for the 1000 km stretch of the MLH-II highway through UP and Uttarakhand. We want a partner with regional presence who can deliver on time. Let's discuss how we can structure this contract.",
+        "timestamp": "2026-05-22T10:27:33.936Z"
+      },
+      {
+        "role": "user",
+        "text": "Nitish, we'd like to subcontract this stretch. We offer 45 lakhs per km, Design Configuration D, and we would like to spread the payments over 4 years to manage the cash flow.",
+        "timestamp": "2026-05-22T10:27:33.941Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you, Prakash, for presenting your initial offer. It's a good starting point, and we appreciate your interest in this critical project.\n\nHowever, there are a few key areas where we'll need to see significant adjustments to align with R.L. Builders' requirements.\n\nFirstly, regarding the payment structure: Due to our current immediate liquidity needs, we absolutely cannot accept payments extending beyond three years. Our standard requirement for a project of this scale, which we would need for this subcontract, is 50% upfront, 25% in Year 1, and the remaining 25% in Year 2. Spreading payments into a fourth year is simply not feasible for us.\n\nSecondly, on the design configuration: While we appreciate your proposal for Design Configuration D, our national brand reputation hinges on consistency and high quality across all our projects. Deviating to D introduces elements that could impact our brand image and the overall project integrity – think of potential negative press from poorly designed ramps, for example. We strongly prefer to maintain Configuration C as a baseline, or even explore options like B or A, to ensure the highest standards and protect our national image.\n\nFinally, concerning your proposed construction fee of 45 lakhs per km: While it's above our absolute minimum, for a project of this magnitude and importance, and given the quality and timely delivery we expect, we were anticipating a figure closer to our target range. We believe there's definitely room to improve on this, especially considering the potential long-term partnership this project could foster. R.L. Builders is planning to bid on the significant freight corridor project next year, and a strong, successful collaboration on MLH-II with favorable terms would position Sharma Infra Ltd. very well for future opportunities with us on that undertaking.\n\nLet's discuss how we can bring these points closer to our mutual benefit.",
+        "timestamp": "2026-05-22T10:27:44.298Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "C",
+      "overallScore": 62,
+      "summary": "Elena (as Prakash Sharma) initiated the negotiation with a comprehensive first offer, covering price, design, and payment terms. However, this offer proved to be largely misaligned with the opponent's stated priorities, leading to a firm rejection across all key variables. The student did not get an opportunity to counter within this transcript.",
+      "strengths": [
+        "Initiated the negotiation with a clear, multi-variable opening offer.",
+        "Demonstrated awareness of the key negotiable items (price, design, payment schedule)."
+      ],
+      "weaknesses": [
+        "Failed to make an opening offer that sufficiently accounted for the opponent's known constraints and preferences regarding liquidity and brand reputation.",
+        "Proposed payment terms (4 years) that were explicitly outside the opponent's acceptable range (maximum 3 years, preferably 2).",
+        "Suggested a design configuration (D) that negatively impacted the opponent's brand and incurred costs, directly conflicting with their stated preference for C or better.",
+        "Did not appear to conduct adequate information gathering or pre-negotiation analysis to calibrate the initial offer more favorably for the other party, which would have allowed for a more strategic anchor.",
+        "No observed attempt to explore underlying interests before making an offer."
+      ],
+      "concessionPatternAnalysis": "The student (Prakash Sharma) made a single opening offer. No concessions were made by the student within this transcript, as the opponent (Nitish Reddy) firmly rejected all points of the initial offer and presented their counter-demands.",
+      "agreementDetails": "No agreement was reached in this negotiation snippet. The discussion concluded with Nitish Reddy rejecting Prakash Sharma's opening offer and outlining R.L. Builders' specific requirements and desired adjustments across price, design, and payment terms."
+    },
+    "createdAt": "2026-05-22T10:27:33.937Z",
+    "closedAt": "2026-05-22T10:27:54.200Z"
+  },
+  {
+    "id": "sess_1779446628307",
+    "simId": "sim_biotech_seller",
+    "studentName": "Andy lee",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Andy, thank you for meeting with me today. As you know, we at Naturally Cotton are very interested in acquiring Biotech's new manufacturing technology for the AG2 enzyme. I am looking forward to our discussion and hoping we can reach a mutually beneficial agreement. Let's get started—what are your thoughts on how we should begin?",
+        "timestamp": "2026-05-22T10:43:48.307Z"
+      },
+      {
+        "role": "user",
+        "text": "Thank you, Kim. We believe this technology can give Naturally Cotton a strong cost and competitive advantage in the AG2 market. I’d suggest we begin by discussing the value it brings to your business and then explore a fair deal structure for both sides.",
+        "timestamp": "2026-05-22T10:45:03.677Z"
+      },
+      {
+        "role": "model",
+        "text": "I agree, Andy, understanding the value is key. We certainly see the potential for this technology to streamline our AG2 production, offering *some* advantage, though we also have other avenues for optimizing our processes internally if needed.\n\nBased on our internal analysis and considering the investment we've made in similar, albeit slightly different, enzyme technologies in the past – we acquired a comparable manufacturing process just last year for around £760,000 – we believe a figure in that ballpark would be a reasonable starting point for this technology. We're looking for a swift and straightforward acquisition.\n\nWhat are your initial thoughts on this figure?",
+        "timestamp": "2026-05-22T10:45:07.359Z"
+      },
+      {
+        "role": "user",
+        "text": "I understand your perspective, Kim, but this technology offers a much larger strategic advantage given the AG2 market size and the potential impact on your current profitability. Unlike the earlier deal, this process is scalable quickly and could help protect Naturally Cotton from competitive pressure in the coming years.\nConsidering its commercial value, I believe a figure significantly higher than £760,000 would better reflect the opportunity this technology provides.",
+        "timestamp": "2026-05-22T10:45:42.967Z"
+      },
+      {
+        "role": "model",
+        "text": "I appreciate your point about the strategic advantage, Andy, and we do see its utility. However, \"significantly higher\" is a broad statement. While we recognize the potential for process improvement, we also have robust internal R&D capabilities that can develop a similar solution within a couple of years, albeit with a time investment. This is an option we are actively pursuing.\n\nOur priority here is efficiency and speed. We're looking to make a quick, decisive acquisition if the terms are right. A protracted negotiation doesn't benefit either of us, especially with the market moving as it is.\n\nSo, while I understand you believe it's worth more, a figure needs to reflect a mutual understanding of value and our alternatives. Could you elaborate on what you consider a \"significantly higher\" figure to be, so we have a concrete basis for discussion?",
+        "timestamp": "2026-05-22T10:45:46.509Z"
+      },
+      {
+        "role": "user",
+        "text": "Kim, I understand your position and I agree that speed and efficiency are important for both of us. At the same time, this technology gives Naturally Cotton an immediate market advantage rather than waiting years for internal development.\nGiven the commercial impact and scalability, we believe a valuation around £3 million is justified. That said, if we can move quickly toward closing, I’m willing to discuss practical terms that work for both sides.",
+        "timestamp": "2026-05-22T10:47:41.316Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, £3 million is a substantial figure, far beyond what we would typically consider for this kind of technology, especially when balanced against our internal R&D capabilities. As I mentioned, we can develop a similar process ourselves in two years for a cost of around £400,000, and that path guarantees us full control without any licensing fees.\n\nWhile your technology offers speed, £3 million doesn't reflect a reasonable return for us given our existing alternatives. The immediate market advantage, while certainly a factor, does not, in our assessment, bridge that gap. We're looking for a good return on investment, not just speed at any cost.\n\nHowever, I am serious about closing this quickly, and that means being pragmatic. If we can find a *mutually beneficial* financial arrangement, one that significantly re-evaluates that £3 million figure downwards, I'd be willing to structure the payments in a way that could be advantageous. For example, we could look at spreading payments over two years, perhaps with a portion upfront and the remainder in the second year. This approach could offer you sustained revenue while also optimizing the net present value for us.\n\nLet's be clear, though, this is a one-time opportunity for Biotech with Naturally Cotton. If we can't find common ground on the overall cost that makes sense for us, we will pursue our own development. So, with a strong focus on immediate agreement, what's a more realistic figure you had in mind, considering our alternative and the value of a swift, clean deal for Biotech?",
+        "timestamp": "2026-05-22T10:47:45.579Z"
+      }
+    ],
+    "status": "active",
+    "report": null,
+    "createdAt": "2026-05-22T10:43:48.307Z"
+  },
+  {
+    "id": "sess_1779447174875",
+    "simId": "sim_biotech_seller",
+    "studentName": "Andy lee",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Andy, thank you for meeting with me today. As you know, we at Naturally Cotton are very interested in acquiring Biotech's new manufacturing technology for the AG2 enzyme. I am looking forward to our discussion and hoping we can reach a mutually beneficial agreement. Let's get started—what are your thoughts on how we should begin?",
+        "timestamp": "2026-05-22T10:52:54.875Z"
+      },
+      {
+        "role": "user",
+        "text": "Thank you, Kim. We believe this technology can provide Naturally Cotton with a meaningful cost and competitive advantage in the AG2 market. I suggest we begin by discussing the value and strategic benefits it offers your business, and then explore a deal structure that works well for both sides.",
+        "timestamp": "2026-05-22T10:54:05.912Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, I appreciate your perspective on the strategic benefits. We certainly agree that this technology has the *potential* to offer advantages, which is why we're here.\n\nHowever, from our vantage point, the value is also tempered by a few factors, including the costs and timelines associated with integrating new technology, as well as the alternative paths we have for innovation. We've also had experience with similar acquisitions in the past, for example, a comparable technology we acquired last year for £760,000.\n\nI'm ready to discuss a deal structure that reflects a fair and reasonable valuation for both parties. I'd propose we start by discussing a figure that aligns with the practical value this brings to our operations, taking into account our internal development costs for similar solutions and the competitive landscape. What are your initial thoughts on a fair acquisition price for this technology?",
+        "timestamp": "2026-05-22T10:54:10.662Z"
+      },
+      {
+        "role": "user",
+        "text": "Kim, we understand integration and development considerations, but this technology offers an immediate efficiency advantage and reduces the risk of competitors gaining ground while internal alternatives are being developed.\n\nGiven its scalability and commercial impact, we believe a valuation in the £2.5–3 million range is fair. That said, we’re open to discussing terms that support a quick and smooth agreement for both sides.",
+        "timestamp": "2026-05-22T10:54:35.567Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, I appreciate your valuation, but I must say that range is considerably higher than what we had anticipated, and frankly, beyond what we believe this technology would deliver in immediate, *net* efficiency advantage, especially considering the investment required to integrate it effectively into our existing operations.\n\nWhile we see the potential, we also have a clear understanding of our internal capabilities. As I mentioned, we've developed similar processes in-house in the past, and we have the capacity to develop an equivalent solution for this particular enzyme within two years for an investment of around £400,000. Of course, that would take time, but it clearly defines our alternative and the upper limit of what we'd consider for an acquisition that provides an *immediate* advantage. Our goal here is to accelerate our timeline, not to overpay for something we can develop ourselves.\n\nGiven these factors, and referencing our previous acquisition of similar technology for £760,000, we would be looking for a figure closer to that mark. To ensure we can move swiftly and to show our commitment to a long-term partnership, we could consider an offer in the region of **£1 million**. To make this even more attractive and to optimize cash flow for both parties, we could structure the payment with a significant portion upfront and the remainder in the second year. How does that sound as a starting point for our discussion?",
+        "timestamp": "2026-05-22T10:54:43.326Z"
+      },
+      {
+        "role": "user",
+        "text": "Kim, I appreciate the offer and your willingness to move quickly. However, £1 million does not fully reflect the strategic and commercial value this technology brings, especially considering the immediate market advantage and cost savings it could provide Naturally Cotton over the next few years.\n\nThat said, I understand your internal alternative and the need for a practical agreement. If we are aiming for a swift and clean transaction, I believe a figure closer to £2 million, with most of it paid upfront, would represent a more balanced outcome for both sides.",
+        "timestamp": "2026-05-22T10:55:14.957Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, I understand your desire to capture the full value, and I appreciate your willingness to be flexible. However, £2 million is still a significant leap from what we believe is a fair market value for us, particularly when we factor in our robust internal R&D capabilities that can develop a comparable solution for £400,000 over two years. While your technology offers an immediate advantage, that speed has a diminishing return if the price becomes prohibitive.\n\nWe are truly keen to finalize this quickly, and I believe that urgency benefits both our companies. A prolonged negotiation simply carries opportunity costs for both sides.\n\nTo reflect that urgency and our strong desire to secure this technology *now*, and to bridge the gap somewhat, Naturally Cotton would be prepared to offer **£1.3 million.**\n\nFurthermore, to optimize cash flow for both Biotech and Naturally Cotton, and to facilitate a swift agreement, we could structure this with **50% of the payment upfront and the remaining 50% paid in the second year.** This staggered payment approach offers financial flexibility for both parties involved, making the overall deal more attractive and allowing for a smoother integration period for us. What are your thoughts on this revised proposal?",
+        "timestamp": "2026-05-22T10:55:20.249Z"
+      },
+      {
+        "role": "user",
+        "text": "Kim, I appreciate the movement and your focus on reaching an agreement quickly. However, with the deferred payment structure, the effective present value of the deal is even lower from our perspective. Given the competitive advantage and immediate scalability this technology offers, £1.3 million split over two years is still difficult for us to justify.\n\nIf Naturally Cotton is serious about closing this today, I believe we could move toward a middle ground around £1.7 million, with a stronger upfront component. That would better balance the value of immediate access for you and the financial realities for Biotech.",
+        "timestamp": "2026-05-22T10:55:45.486Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, I understand your concern regarding the present value, and you've made a fair point about the stronger upfront component. However, the true value of this technology, for us, is carefully balanced against our internal development costs and the overall strategic picture.\n\nWe are indeed serious about closing this today. The competitive landscape means that delays are costly for Naturally Cotton, and frankly, for Biotech as well, given the ongoing opportunity cost of keeping this technology uncommercialized.\n\nTo demonstrate our strong commitment to finalizing this agreement *now*, and to find that crucial middle ground you mentioned, I'm prepared to make a definitive offer. We will offer **£1.6 million** for the technology.\n\nTo address your preference for a stronger upfront payment, we can structure this as **70% paid immediately upon agreement, and the remaining 30% paid at the beginning of the second year.**\n\nThis proposal represents a significant increase from our previous offer, narrowing the gap considerably, while still allowing us to manage our cash flow effectively through a partial deferred payment. It reflects the urgency we both share and our desire to secure this technology without further delay.\n\nThis is our strongest offer to conclude this today, Andy. What do you say? Shall we shake on this and move forward?",
+        "timestamp": "2026-05-22T10:55:56.158Z"
+      },
+      {
+        "role": "user",
+        "text": "Kim, I appreciate the flexibility and the seriousness of your offer. £1.6 million with 70% upfront is moving much closer to a structure we can work with, and I agree that concluding this efficiently benefits both sides.\n\nIf we can slightly improve the upfront security — for example, keeping the total at £1.6 million with a higher immediate payment component and clear payment terms for the remaining balance — then I believe we are very close to reaching an agreement today.",
+        "timestamp": "2026-05-22T10:56:25.684Z"
+      },
+      {
+        "role": "model",
+        "text": "Andy, I understand. Your desire for stronger upfront security is a reasonable point, and I want to ensure we address it to get this deal done today.\n\nThe total price of **£1.6 million** remains firm, as that represents the maximum value we see for this technology, balancing it against our other options and the need for a swift agreement.\n\nHowever, to truly meet your need for a higher immediate payment component, Naturally Cotton is prepared to adjust the payment structure further. We can offer **80% of the £1.6 million paid immediately upon signing, with the remaining 20% to be paid at the beginning of the second year.** This provides a significantly larger upfront sum for Biotech while still offering us a minimal degree of cash flow management.\n\nThis revised structure makes the vast majority of the payment immediate, offering excellent upfront security, and the terms for the remaining balance are clear and straightforward.\n\nAndy, this truly is our best and final offer to acquire this technology today. We want to move forward. What do you say? Can we finalize this agreement and get the paperwork started?",
+        "timestamp": "2026-05-22T10:56:32.441Z"
+      },
+      {
+        "role": "user",
+        "text": "Kim, I appreciate the effort to bridge the gap, and I think the revised structure addresses many of our concerns. £1.6 million with 80% upfront provides the certainty and speed we were looking for.\n\nOn that basis, I’m prepared to move forward with the agreement and begin the paperwork today. I believe this creates a strong outcome for both Biotech and Naturally Cotton.",
+        "timestamp": "2026-05-22T10:57:59.359Z"
+      },
+      {
+        "role": "model",
+        "text": "Excellent, Andy! I'm very pleased to hear that. I believe this is a genuinely strong and fair outcome for both Naturally Cotton and Biotech Limited.\n\nSecuring this technology will allow us to move forward without delay, and I'm confident it will be a successful partnership.\n\nThank you for your constructive negotiation and your willingness to find common ground. Let's get that paperwork started. My team is ready to begin the process immediately.",
+        "timestamp": "2026-05-22T10:58:01.060Z"
+      },
+      {
+        "role": "user",
+        "text": "Thank you, Kim. I appreciate the constructive approach from your side as well. I’m glad we were able to reach an agreement that works for both companies.\n\nWe’re ready to proceed with the documentation and finalize the transfer process. I look forward to completing this smoothly and efficiently.",
+        "timestamp": "2026-05-22T10:58:20.536Z"
+      },
+      {
+        "role": "model",
+        "text": "Excellent! I'm genuinely pleased we could conclude this today, Andy. This agreement is a win-win, and I'm confident that the AG2 enzyme technology will be a valuable asset for Naturally Cotton, while also providing Biotech with fair compensation and a quick resolution.\n\nMy team will be in touch shortly to coordinate all the necessary documentation. I look forward to a smooth and efficient finalization process. Thank you again, Andy.",
+        "timestamp": "2026-05-22T10:58:24.336Z"
+      },
+      {
+        "role": "user",
+        "text": "Thank you, Kim. I’m pleased we could reach a mutually beneficial agreement and conclude this efficiently. The terms reflect both the strategic value of the technology and the importance of moving quickly for both our companies.\n\nWe’ll coordinate with your team on the documentation and transfer process from our side as well. I appreciate the professional and constructive negotiation, and I look forward to completing the transaction smoothly.",
+        "timestamp": "2026-05-22T10:58:45.954Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you, Andy. I completely agree. The professional and constructive approach from both sides allowed us to achieve a swift and mutually beneficial agreement, which was crucial given the strategic importance of this technology.\n\nI'm confident this deal sets us up for continued success, and I look forward to completing the transaction smoothly with your team. We appreciate Biotech's collaboration on this.",
+        "timestamp": "2026-05-22T10:58:48.461Z"
+      },
+      {
+        "role": "user",
+        "text": "Thank you, Kim. We appreciate Naturally Cotton’s collaborative approach throughout these discussions as well. I’m glad we were able to reach an agreement efficiently and on terms that recognize the value for both sides.\n\nWe’ll have our team coordinate with yours immediately so we can finalize the documentation and ensure a smooth transition of the technology. It’s been a pleasure working with you on this negotiation.",
+        "timestamp": "2026-05-22T10:59:16.322Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you, Andy. The pleasure has truly been mine. I echo your sentiments entirely – reaching this agreement efficiently and on terms that recognize the value for both companies was our primary goal, and I believe we've achieved it.\n\nWe look forward to coordinating with your team on the documentation and ensuring a seamless transition of the technology. It's been a very productive negotiation.",
+        "timestamp": "2026-05-22T10:59:18.728Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "A",
+      "overallScore": 92,
+      "summary": "Andy demonstrated a highly effective negotiation strategy, successfully anchoring high and then managing concessions with precision. They consistently pushed for advantageous payment terms and skillfully leveraged the opponent's urgency, ultimately securing their target price while maintaining a professional and firm demeanor.",
+      "strengths": [
+        "Established a strong initial anchor in the £2.5-3 million range.",
+        "Astutely identified and countered the present value implications of deferred payment structures, consistently advocating for a stronger upfront component.",
+        "Implemented a clear pattern of tapering concessions, moving from £2.5-3M to ~£2M, then to ~£1.7M, and finally holding at £1.6M.",
+        "Effectively demanded reciprocity from the opponent, linking their concessions to Kim's stated desire for a swift resolution.",
+        "Maintained a firm stance on price and payment terms without revealing their reservation price.",
+        "Successfully achieved the target deal price of £1.6 million."
+      ],
+      "weaknesses": [
+        "Allowed the opponent to implicitly anchor first with a low reference point (£760,000 for similar tech) before making their own explicit anchor.",
+        "Did not explicitly ask for the opponent's budget or bottom line, relying on counter-offers instead."
+      ],
+      "concessionPatternAnalysis": "Andy initiated with a strong anchor, followed by strategic and tapering concessions. Their first significant concession was a £0.5-1 million drop, followed by a smaller £0.3 million reduction, indicating a well-managed concession pattern. Crucially, Andy recognized the NPV impact of Kim's deferred payment proposals and shifted focus to negotiating payment terms (upfront percentage) as a core concession point, effectively demanding reciprocity for the proposed speed and structure of the deal. They successfully avoided giving away their reservation price throughout the negotiation.",
+      "agreementDetails": "The parties reached an agreement for the acquisition of the AG2 enzyme manufacturing technology at a total price of £1.6 million. The payment structure was agreed upon as 80% (£1.28 million) paid immediately upon signing, with the remaining 20% (£0.32 million) to be paid at the beginning of the second year."
+    },
+    "createdAt": "2026-05-22T10:52:54.875Z",
+    "closedAt": "2026-05-22T10:59:47.751Z"
+  },
+  {
+    "id": "sess_1779447498009",
+    "simId": "sim_mlh_buyer",
+    "studentName": "alex",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Prakash, thank you for coming. We at R.L. Builders are looking for a reliable subcontractor for the 1000 km stretch of the MLH-II highway through UP and Uttarakhand. We want a partner with regional presence who can deliver on time. Let's discuss how we can structure this contract.",
+        "timestamp": "2026-05-22T10:58:18.009Z"
+      },
+      {
+        "role": "user",
+        "text": "hello nithish,thank you for having me. iappreciate the oppurtunity to discuss the MLH-II project.",
+        "timestamp": "2026-05-22T11:00:04.004Z"
+      },
+      {
+        "role": "model",
+        "text": "Prakash, we've been very impressed with Sharma Infra's reputation, especially your strong presence and expertise in the North Indian region. That's precisely what we're looking for to ensure this crucial MLH-II stretch is completed to the highest standards and on schedule.\n\nRegarding the commercial terms, for a project of this scale and importance, our standard construction fee for the 1000 km stretch would be in the range of **70 lakhs per kilometer**. This reflects the quality and timely delivery we expect, which is paramount to maintaining R.L. Builders' national brand reputation. What are your initial thoughts on this?",
+        "timestamp": "2026-05-22T11:00:07.202Z"
+      },
+      {
+        "role": "user",
+        "text": "Nitish, I appreciate you being upfront, I completely agree that for a project as high-profile as MLH-II, there can be no compromises on standards.\nHowever, 70 lakhs per kilometer is a tough.o be honest, at that price point, it becomes very difficult for me to make the numbers work while still delivering the high level of execution you’re expecting. I’m looking to rebuild my firm's market share, so I want to make this partnership work, but I need us to find some middle ground.\nDesign Flexibility: If R.L. Builders could provide Design Configuration D or E, that would give me the autonomy I need to manage land acquisition challenges more effectively. Each step up from configuration C adds significant value to the project, which would really help bridge that pricing gap.",
+        "timestamp": "2026-05-22T11:05:43.254Z"
+      },
+      {
+        "role": "model",
+        "text": "Prakash, I appreciate your candor and your desire to make this partnership work. We absolutely share the goal of a successful collaboration.\n\nRegarding your suggestion for Design Configuration D or E, I must be very clear. Our brand, R.L. Builders, is built on a reputation for uncompromising quality and meticulous design, especially for critical infrastructure like national highways. Deviations beyond configuration C, such as D or E, introduce significant risks to our national brand image. Poorly designed ramps or unconventional layouts, even if they simplify land acquisition, can lead to negative press and erode public trust in our projects. Frankly, it costs us significantly in terms of future business and reputation damage – each step beyond C is a substantial hit.\n\nTherefore, we are quite firm on maintaining at least Design Configuration C. In fact, we would prefer to work with configurations B or even A, as they offer optimized designs that further enhance the user experience and overall project quality, aligning perfectly with our brand standards. We believe this is crucial for the long-term success of MLH-II and both our reputations.\n\nNow, concerning the construction fee, while I understand 70 lakhs/km might seem high, it reflects the premium quality, timely delivery, and the R.L. Builders' brand assurance we bring to the table. However, to show our commitment to finding a middle ground, particularly if we can maintain our design standards at C, what would be a more workable figure for you, keeping in mind the regional expertise you bring?",
+        "timestamp": "2026-05-22T11:05:48.962Z"
+      },
+      {
+        "role": "user",
+        "text": "Yes , i hear you and i am clear on the importance of your brand reputation. I respect that R.L Builders prioritizes design integrity and public trust. If maintaining Design Configuration C is non-negotiable to protect that brand image, I am willing to align with that.\nHowever, let’s be realistic about the trade-offs. Moving from a higher autonomy configuration (like D) down to C creates significant cost pressures for me because I lose the flexibility to optimize ramp and flyover placements against the skyrocketing land costs in these districts. Each step down from C actually increases my operational costs by 80 Cr\nTo make this deal work and reach our goal of 840 Cr in toll revenue potential:  Construction Fee: I cannot do 70 lakhs per km. That would put the project cost at 800 Cr (inclusive of 100 Cr materials/labor), leaving me with almost no margin to handle the complexities of a 1000 km stretch. Would you be open to 45 lakhs per km? At this price, it’s a fair reflection of the regional expertise I’m bringing, while still allowing me to deliver the high standards you require.",
+        "timestamp": "2026-05-22T11:08:59.493Z"
+      },
+      {
+        "role": "model",
+        "text": "Prakash, I appreciate your commitment to Design Configuration C. That aligns perfectly with our vision for MLH-II and ensures the integrity of the R.L. Builders brand, which, as we discussed, is non-negotiable for us. I understand that maintaining C might present some challenges on your end regarding land acquisition flexibility, and I respect your transparency on that.\n\nHowever, regarding the construction fee of 45 lakhs per km, I must be frank – that figure is considerably below what we can accept for a project of this magnitude and strategic importance. While it's above our absolute minimum, it doesn't adequately reflect the value of this partnership for R.L. Builders, nor does it allow us to meet our internal objectives for securing this subcontract. We're looking for a partner who can deliver exceptional quality without compromising our overall project profitability.\n\nWe are looking for something much closer to our initial figure. To make this deal work and ensure it's mutually beneficial for both our companies, we need to be discussing numbers significantly higher, ideally in the range of **60-65 lakhs per km**. This would allow us to move forward with confidence.\n\nFurthermore, another crucial aspect for us to consider, given our current project portfolio and immediate liquidity needs, is the payment schedule. We would require **50% of the total fee upfront**, with **25% in Year 1** and the remaining **25% in Year 2**. This accelerated payment structure is essential for our current liquidity management.\n\nIf we can align on a construction fee closer to our desired range and secure these payment terms, I believe we have a solid foundation for not just this project, but for potential future collaborations. Your regional expertise, for instance, would be invaluable for the significant freight corridor deal we'll be tendering next year.",
+        "timestamp": "2026-05-22T11:09:10.395Z"
+      },
+      {
+        "role": "user",
+        "text": "Nitish, I understand your position regarding R.L. Builders' financial requirements and the necessity of managing liquidity given your current project portfolio. I want to be a reliable partner for you on the MLH-II project, but we have a significant gap to close.\n\nIf I accept a construction fee of 60 lakhs per km and your requested payment schedule (50% upfront, 25% Year 1, 25% Year 2), my financial position becomes extremely strained. Based on the project constraints, here is why that structure is difficult for me:\n\nPayment Savings:By paying 50% upfront, I lose all potential for \"payment savings\" on that portion of the contract. Currently, payments delayed to later years generate between 10% to 50% savings, which are critical for me to offset the 100 Cr in fixed material and labor costs.\n\n\n \nNet Revenue:At 60 lakhs/km, the construction price alone is 600 Cr. Adding the 100 Cr in costs  brings the gross project cost to 700 Cr. With zero payment savings from an upfront structure, my net cost remains high.\n\n\nAlternative Opportunity:My alternative project in Haryana offers a guaranteed net profit of 200 Cr. Any agreement I sign with you must provide a superior net value compared to this alternative to be viable for my company.\n\n\nTo bridge this gap, I am prepared to offer a compromise:\n\n1. Construction Fee: I can move to 55 lakhs per km This is a significant step toward your 60-65 lakh range, reflecting my desire to secure this partnership and prove our quality.\n2. Payment Terms:I cannot do 50% upfront. However, I can agree to 20% upfront**, with the remaining  80% spread over years 1 through 3 This provides you with immediate liquidity while allowing me to realize enough \"payment savings\" in the later years to make the project financially viable.\n\n\n3. \nFreight Corridor Commitment: To make this work, I need to see a formal commitment or a \"right of first refusal\" for the freight corridor project next year. This long-term stability is what justifies me taking a tighter margin on MLH-II today.\n\n\n\nIf we agree on 55 lakhs per km with the  20/80 payment split** and the freight corridor partnership, the project becomes a solid, mutually beneficial foundation.\n\nDoes this offer enough of a middle ground to align with your liquidity needs while keeping the project viable for me?",
+        "timestamp": "2026-05-22T11:11:31.159Z"
+      },
+      {
+        "role": "model",
+        "text": "Prakash, I truly appreciate your willingness to align on Design Configuration C. That is a critical point for R.L. Builders, as maintaining design integrity is paramount to our brand reputation, and it avoids significant downstream costs for us. So, thank you for that understanding.\n\nHowever, we still have some crucial aspects to resolve, particularly regarding the commercial terms you've put forward.\n\nWhile your offer of 55 lakhs per km is a step up, it's still below the range we're looking for, especially when coupled with the proposed payment schedule. I must reiterate, our immediate liquidity needs are very real, and extending payments beyond Year 2 simply isn't viable for us. Payments that stretch into Year 3 incur a 50% penalty on our end, which significantly erodes the value of the contract for R.L. Builders.\n\nTherefore, the payment terms are non-negotiable for us: we require **50% upfront**, **25% in Year 1**, and the final **25% in Year 2**. This accelerated schedule is absolutely essential for us to manage our financial commitments and avoid substantial penalties.\n\nRegarding the construction fee, if we can agree on these payment terms, I believe we can find a mutually beneficial figure closer to the **60-65 lakhs per km** range we discussed earlier. This project's importance warrants a premium, and your regional expertise is valuable.\n\nAs for the freight corridor project next year, I want to be clear: Sharma Infra's strong regional presence and commitment to quality would indeed make you a prime candidate. A successful and smoothly executed partnership on MLH-II, structured on terms that meet both our operational and financial requirements, would undoubtedly position you very favorably for future R.L. Builders projects, including that significant freight corridor. Consider this a strong incentive and a testament to our desire for a long-term relationship.\n\nLet's focus on finalizing the MLH-II terms first. Can we find a way to meet on the payment structure and nudge the construction fee closer to our desired range?",
+        "timestamp": "2026-05-22T11:11:49.734Z"
+      },
+      {
+        "role": "user",
+        "text": "Nitish, I hear your concerns about liquidity and the penalties associated with the payment schedule. I understand that for a major player like R.L. Builders, managing cash flow is not just a preference—it’s a operational necessity.\n\nI’m willing to move closer to your requirements to secure this partnership, provided we can make the numbers work for my firm. Here is my final proposal to resolve the MLH-II terms:\n\n* **Construction Fee:** I will agree to **60 lakhs per km**. This brings us into your target range and reflects the premium value I place on our long-term collaboration.\n* **Payment Terms:** I understand the necessity of your accelerated schedule. I can agree to your structure: **50% upfront, 25% in Year 1, and 25% in Year 2**. While this limits my ability to leverage \"payment savings,\" I am willing to accept this as part of our strategic partnership.\n\n\n* **Freight Corridor:** I accept your assurance that a successful delivery on MLH-II will position Sharma Infra as the prime candidate for the freight corridor. I am prepared to move forward with the understanding that this is the beginning of a long-term, mutually beneficial relationship.\n\n\n\n**Here is the financial summary of this agreement:**\n\n* \n**Expected Toll Revenue (Design C):** 840 Cr.\n\n\n* \n**Construction Price:** 60 lakhs per km × 1000 km = 600 Cr.\n\n\n* \n**Materials and Labor:** 100 Cr.\n\n\n* **Payment Savings:** Since 50% is upfront, 25% in Year 1, and 25% in Year 2:\n* Year 0 (50% of 600 = 300 Cr): 0% savings = 0 Cr.\n\n\n* Year 1 (25% of 600 = 150 Cr): 10% savings = 15 Cr.\n\n\n* Year 2 (25% of 600 = 150 Cr): 20% savings = 30 Cr.\n\n\n* \n**Total Payment Savings:** 45 Cr.\n\n\n\n\n* \n**Net Construction Price (600 + 100 - 45):** 655 Cr.\n\n\n* \n**Net Revenue of Deal (840 - 655):** 185 Cr.\n\n\n\nNitish, with a Net Revenue of 185 Cr, this project is slightly below my alternative 200 Cr project in Haryana. However, I am willing to take this on at 185 Cr because I value the brand association with R.L. Builders and the future opportunity of the freight corridor.\n\nAre we in agreement? If so, I am ready to sign off on these terms immediately.",
+        "timestamp": "2026-05-22T11:12:21.151Z"
+      },
+      {
+        "role": "model",
+        "text": "Prakash, this is excellent news! I truly appreciate your commitment and willingness to work towards a mutually beneficial agreement.\n\nI can confirm that R.L. Builders is in full agreement with your proposal:\n\n1.  **Construction Fee:** **60 lakhs per kilometer** for the 1000 km stretch of MLH-II. This is a fair reflection of the quality and expertise we both bring to this project.\n2.  **Payment Terms:** The accelerated schedule of **50% upfront, 25% in Year 1, and 25% in Year 2** is precisely what we need for our immediate liquidity requirements. Thank you for accommodating this critical aspect.\n3.  **Design Configuration:** Your acceptance of **Design Configuration C** is vital for protecting the R.L. Builders brand and ensuring the highest standards for this national highway.\n4.  **Freight Corridor:** As I mentioned, a successful execution of the MLH-II project under these terms will absolutely position Sharma Infra as a prime and favored partner for R.L. Builders for the upcoming freight corridor project. We value long-term, reliable partnerships, and your commitment here certainly demonstrates that.\n\nPrakash, you've shown great strategic thinking by valuing the long-term relationship with R.L. Builders and the future opportunities, even with a slightly tighter margin on your end for this specific project. We recognize that commitment, and we're excited about the prospect of building a strong, enduring partnership.\n\nConsider us in agreement. I'm ready to proceed with the necessary documentation to formalize this deal.",
+        "timestamp": "2026-05-22T11:12:32.366Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "C-",
+      "overallScore": 60,
+      "summary": "Prakash Sharma quickly conceded on design autonomy, accepting Configuration C despite claiming significant cost implications. He struggled to maintain leverage on price and financing terms, ultimately agreeing to the opponent's preferred structure on both. Critically, he accepted a deal with a net revenue below his stated BATNA, relying heavily on an unquantified future business assurance.",
+      "strengths": [
+        "Maintained a professional and collaborative tone throughout the negotiation.",
+        "Attempted to anchor the price early in the negotiation, though it was quickly countered.",
+        "Acknowledged and validated the opponent's key concerns (brand reputation, liquidity needs).",
+        "Introduced the future freight corridor deal as a potential long-term benefit and bargaining chip."
+      ],
+      "weaknesses": [
+        "Conceded entirely on Design Configuration C without securing sufficient compensation, despite stating it would increase his operational costs by 80 Cr.",
+        "Fully accepted the opponent's aggressive payment terms (50% upfront, 25% Year 1, 25% Year 2), which significantly reduced his potential payment savings.",
+        "Agreed to a construction fee of 60 lakhs per km, which was at the higher end of the opponent's range and significantly above his initial target.",
+        "Accepted a deal (185 Cr net revenue) that was explicitly below his stated BATNA (200 Cr), justifying it with intangible future goodwill rather than quantifiable benefits.",
+        "Revealed his BATNA and then accepted less than it, weakening his final bargaining position.",
+        "Lack of effective trade-off management; gave significant concessions on design, price, and financing without securing a firm, reciprocal commitment for the freight corridor."
+      ],
+      "concessionPatternAnalysis": "Prakash made large, unilateral concessions early in the negotiation, particularly on design configuration, despite claiming cost implications. On financing, he moved from a more favorable position (20% upfront, 80% over 3 years) to fully accepting the opponent's desired terms (50% upfront, 25% Y1, 25% Y2). His price concessions were also significant (from 45 lakhs to 60 lakhs per km). While he requested reciprocity in the form of a commitment for the freight corridor, he ultimately accepted a verbal assurance, indicating a pattern of giving ground on concrete terms for less concrete future benefits. He also prematurely revealed his reservation price and accepted a deal below it.",
+      "agreementDetails": "Prakash Sharma agreed to subcontract the 1000 km stretch of the MLH-II highway for a construction fee of 60 lakhs per kilometer. The payment terms are set at 50% upfront, 25% in Year 1, and 25% in Year 2. The design configuration for the project will be C. Sharma Infra received an assurance that successful execution of MLH-II will position them as a prime candidate for the future freight corridor project. The calculated net revenue for Sharma Infra from this deal is 185 Cr, which is below their stated alternative opportunity (BATNA) of 200 Cr."
+    },
+    "createdAt": "2026-05-22T10:58:18.009Z",
+    "closedAt": "2026-05-22T11:13:09.560Z"
+  },
+  {
+    "id": "sess_1779447680920",
+    "simId": "sim_mlh_seller",
+    "studentName": "Manidheeraj",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Nitish, thank you for meeting. Sharma Infra is very interested in bidding as a subcontractor for the 1000 km stretch of the MLH-II Multi-Lane Highway. Since we have a strong track record in this region, we believe we are the ideal partner to construct it on time. Let's discuss the price per km and the contract terms.",
+        "timestamp": "2026-05-22T11:01:20.920Z"
+      },
+      {
+        "role": "user",
+        "text": "Hello Prakash, thank you for meeting. Given the massive scale and high toll revenue potential of the MLH-II corridor, we are looking at a construction fee of 70 Lakhs per km.\n\nTo ensure strong project momentum, we propose our standard payment schedule of 50% upfront, 25% in Year 1, and 25% in Year 2, alongside Design Configuration B.\n\nHow do these initial terms align with your projections?",
+        "timestamp": "2026-05-22T11:02:09.069Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you for outlining your initial proposal, Nitish. We appreciate your confidence in the MLH-II corridor's potential. However, I must be direct – your proposed terms are significantly different from what we can work with and would make this project unviable for Sharma Infra.\n\nLet's break it down:\n\n1.  **Construction Fee (70 Lakhs/km):** This is considerably higher than our operational budget allows for a project of this nature. We've benchmarked closer to the **60 lakhs per km** mark, and anything above that would require substantial adjustments in other areas to make it feasible for us.\n\n2.  **Design Configuration (B):** Configuration B offers very little autonomy, which is a major concern. As you know, land acquisition, particularly in the regions of UP and Uttarakhand, is increasingly complex and expensive due to speculative activity. To minimize costly land purchases, avoid significant delays, and manage the project efficiently, we require maximum flexibility. We need **Design Configuration E, or at the very least D**. Each level of autonomy provides critical cost savings and operational efficiency, especially when dealing with the placement of ramps, flyovers, and underpasses.\n\n3.  **Payment Schedule (50% upfront, 25% Year 1, 25% Year 2):** This payment structure, with such a high upfront component and quick disbursement, is simply not workable for Sharma Infra on a project of this scale. It would place immense pressure on our working capital. To ensure a smooth financial flow for both parties, and given the current liquidity environment – which I know R.L. Builders is also carefully managing – we would require a structure of **zero payment upfront, with payments spread evenly over 5 years.**\n\nNitish, we are very eager to secure this subcontract for MLH-II; it's vital for our brand and market share. However, these initial terms would put us well below our required profitability threshold, especially when considering our alternative project options. We believe there's a strong partnership opportunity here, not just for MLH-II, but potentially for future projects like the upcoming freight corridor, where we could offer significant value at competitive rates. But for *this* deal to proceed, we need significant movement on all these fronts.",
+        "timestamp": "2026-05-22T11:02:21.195Z"
+      },
+      {
+        "role": "user",
+        "text": "Prakash, I appreciate your candor. However, stretching payments over 5 years with 0% upfront is a absolute dealbreaker for us, and our company policy strictly forbids any payments beyond Year 3.\n\nTo help with your working capital while protecting our timeline and brand, here is a counter-proposal:\n\nPayment Schedule: We can drop the upfront requirement to 30% upfront, 40% in Year 1, and 30% in Year 2. No payments in Year 3 or beyond.\n\nPrice: We will accept your 60 Lakhs per km for MLH-II.\n\nDesign: We can meet halfway at Design Configuration C to give you operational flexibility without hurting our brand.\n\nFreight Corridor: Since you mentioned it, if we close MLH-II on these terms, I am willing to guarantee you the contract for next year's Freight Corridor at a highly lucrative premium price of 25 Lakhs per km.",
+        "timestamp": "2026-05-22T11:03:43.059Z"
+      },
+      {
+        "role": "model",
+        "text": "Nitish, I truly appreciate your willingness to come down on the construction fee to 60 lakhs per km, and the reduced upfront payment of 30% is a step in the right direction for our working capital. The guaranteed freight corridor contract at 25 lakhs per km is also a very attractive long-term prospect and shows a strong commitment to a lasting partnership.\n\nHowever, let's be frank. While these concessions are significant, the current net revenue generated by this MLH-II proposal for Sharma Infra still only *just* meets our minimum threshold to consider it over a guaranteed alternative project we have in hand. To make MLH-II a truly compelling and mutually beneficial partnership, we need to ensure it provides a clear competitive advantage for us.\n\nMy primary concern remains the **Design Configuration**. While Configuration C offers some flexibility, it doesn't adequately address the substantial and escalating costs associated with land acquisition for crucial infrastructure like ramps, flyovers, and underpasses. Speculation in these regions, particularly Uttar Pradesh and Uttarakhand, makes acquiring prime land incredibly expensive and time-consuming. To genuinely minimize these costs and provide us with the necessary operational leeway to deliver this project efficiently and profitably, we absolutely need **Design Configuration D**. This level of autonomy would allow us the critical flexibility to optimize the alignment and placement, directly translating into significant cost savings for us, which in turn strengthens our ability to deliver a top-tier project for R.L. Builders without unforeseen delays and budget overruns.\n\nI understand your constraints regarding payments beyond Year 3, and I appreciate the reduction in the upfront percentage. But to get this deal firmly over the line and truly incentivize us to dedicate our full resources to MLH-II, securing **Design Configuration D** is crucial. It would move us beyond just breaking even with our alternative, making this project a clear priority and a success for both our companies.",
+        "timestamp": "2026-05-22T11:03:55.530Z"
+      },
+      {
+        "role": "user",
+        "text": "Prakash, I hear you loud and clear on the land acquisition challenges in UP and Uttarakhand. Your need for operational flexibility makes sense.\n\nI am willing to agree to Design Configuration D to give you that critical cost-saving autonomy. However, since this adjustment impacts our brand alignment plans, I need you to reciprocate slightly on the payment velocity to help our immediate mobilization costs.\n\nLet's lock the deal with these final terms:\n\nDesign Configuration: D (Approved)\n\nPayment Schedule: Shift slightly to 40% upfront, 30% in Year 1, and 30% in Year 2 (No payments in Year 3).\n\nPrice: 60 Lakhs per km for MLH-II.\n\nFreight Corridor: Confirmed at 25 Lakhs per km for next year.\n\nIf this works for you, we have a deal and can sign the final agreement worksheet right now.",
+        "timestamp": "2026-05-22T11:04:38.813Z"
+      },
+      {
+        "role": "model",
+        "text": "Nitish, you've presented a very compelling and balanced offer. I appreciate your understanding regarding the complexities of land acquisition and your flexibility on Design Configuration D. That autonomy is indeed critical for our operational efficiency and cost control.\n\nWhile the upfront payment of 40% is still higher than our ideal scenario, I recognize the concessions you've made to meet us on price and design. The commitment to the freight corridor at 25 lakhs per km is also a significant long-term positive for Sharma Infra.\n\nConsidering all factors, this proposal makes the MLH-II project a strong, viable, and strategically important venture for us, clearly surpassing our alternative options.\n\nYes, Nitish, we have a deal. Let's finalize the agreement worksheet. Sharma Infra is ready to deliver an exceptional MLH-II highway for R.L. Builders.",
+        "timestamp": "2026-05-22T11:04:47.847Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "B",
+      "overallScore": 80,
+      "summary": "Nitish opened with strong, favorable terms for R.L. Builders, establishing a clear anchor for the negotiation. He effectively leveraged company policy regarding payment terms to set a firm boundary. While he made significant concessions on both price and design, he demonstrated an ability to link concessions and push for reciprocity in the final round, ultimately securing a deal highly profitable for his company, albeit far from his initial ideal.",
+      "strengths": [
+        "Strong Anchoring: Opened with ideal terms (70 L/km, Design B, 50-25-25 payment schedule).",
+        "Effective Boundary Setting: Clearly articulated and maintained the 'no payments beyond Year 3' policy as a non-negotiable.",
+        "Reciprocity Seeking: In the final offer, he successfully tied his concession on Design D to a demand for an improved upfront payment term.",
+        "Securing the Deal: Successfully closed the agreement, achieving the primary objective of securing the subcontract.",
+        "Relationship Building: Agreed to the freight corridor contract, demonstrating a willingness for future partnership."
+      ],
+      "weaknesses": [
+        "Quick Price Concession: Conceded too readily from 70 Lakhs/km to 60 Lakhs/km in the first counter without extracting sufficient value in return.",
+        "Significant Design Concession: Made substantial concessions on design (from B to D), incurring a significant cost in terms of potential bad publicity for R.L. Builders.",
+        "Failure to Leverage BATNA: Did not mention or utilize his company's alternative offer (Shah Constructions at 250 Cr) to strengthen his bargaining position or justify his demands.",
+        "Suboptimal Payment Terms: While avoiding payments beyond Year 3, the final payment structure (40% upfront, 30% Y1, 30% Y2) is still less favorable than his ideal and incurs higher payment costs for R.L. Builders.",
+        "Early Freight Corridor Concession: Offered the freight corridor guarantee proactively as a sweetener without explicitly linking it to a clear, immediate gain in the MLH-II deal for R.L. Builders."
+      ],
+      "concessionPatternAnalysis": "Nitish's concession pattern was moderate to significant. He made a substantial concession on price (70 to 60 L/km) and an initial design concession (B to C) in his first counter-offer, which also included the proactive addition of the freight corridor. He then made another significant concession on design (C to D) in his final offer. He attempted to gain reciprocity on payments by increasing the upfront percentage (from 30% to 40%) in the last round, which was a good tactical move. However, overall his concessions were more pronounced than the value he explicitly extracted in return for this specific deal. He effectively used 'company policy' to set a firm boundary on the duration of payments, avoiding years 4 and 5.",
+      "agreementDetails": "The agreement reached is for Sharma Infra to undertake the MLH-II highway subcontract at a construction fee of 60 Lakhs per km. The design configuration will be D, allowing Sharma Infra greater autonomy in the placement of ramps, flyovers, and underpasses. The payment schedule is 40% upfront, 30% in Year 1, and 30% in Year 2, with no payments beyond Year 2. Additionally, R.L. Builders has guaranteed Sharma Infra the contract for the upcoming Freight Corridor at 25 Lakhs per km for next year."
+    },
+    "createdAt": "2026-05-22T11:01:20.920Z",
+    "closedAt": "2026-05-22T11:06:54.602Z"
+  },
+  {
+    "id": "sess_1779447808054",
+    "simId": "sim_biotech_buyer",
+    "studentName": "varun",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Kim, thank you for meeting with me today. As sales director of Biotech, I am excited about the possibility of Naturally Cotton acquiring our new manufacturing technology for the AG2 enzyme. We believe this process is highly scalable and will bring immense value. Let's discuss how we might structure a deal for this technology transfer.",
+        "timestamp": "2026-05-22T11:03:28.054Z"
+      },
+      {
+        "role": "user",
+        "text": "Thank you, Andy. I appreciate you taking the time to meet today.\nWe at Naturally Cotton recognize the potential value of your AG2 manufacturing technology and understand why there is significant industry interest in it. From what we’ve learned, the process appears promising, particularly if it can be scaled efficiently for commercial production.",
+        "timestamp": "2026-05-22T11:03:33.216Z"
+      },
+      {
+        "role": "model",
+        "text": "Indeed, Kim. Our AG2 process represents a significant leap forward. It's not just promising; it's a fully developed, rigorously tested technology that offers substantial cost reductions in manufacturing and, crucially for a company of your scale, it's designed for rapid and efficient scaling. We project a full-scale integration within three months, allowing Naturally Cotton to capitalize on its benefits almost immediately.\n\nBefore we dive into the specifics of an agreement, could you share a bit about what Naturally Cotton is looking for in terms of a partnership or acquisition of this technology? Understanding your strategic objectives will help me tailor a proposal that best suits your needs.",
+        "timestamp": "2026-05-22T11:03:35.293Z"
+      },
+      {
+        "role": "user",
+        "text": "That’s helpful context, Andy, and I appreciate the confidence you have in the scalability and readiness of the process. We are particularly interested in understanding a few key areas, the extent of validation already completed, scalability performance under commercial manufacturing conditions and the level of technical support or transition assistance Biotech would provide Perhaps the best next step would be for you to walk me through how Biotech currently values the technology and what kind of arrangement you believe makes sense.",
+        "timestamp": "2026-05-22T11:06:09.506Z"
+      },
+      {
+        "role": "model",
+        "text": "That's a very fair question, Kim, and one I'm happy to address directly.\n\nFirst, let me elaborate on your points. Regarding validation, our AG2 process has undergone extensive and rigorous testing in our labs and pilot facilities. We've meticulously proven its efficacy, stability, and, critically, its efficiency under conditions that closely mimic commercial manufacturing. This isn't theoretical; it's a *validated* process ready for the next step.\n\nAs for scalability under commercial conditions, that was a core design principle from day one. We've engineered this process for seamless and rapid integration into large-scale operations. Our projections, based on our pilot data, show that Naturally Cotton could have this technology fully integrated and operational at commercial scale within **three months**, minimizing any disruption to your existing production lines.\n\nAnd finally, on technical support, Biotech is committed to ensuring a smooth and successful transition. We would provide a comprehensive package including in-depth training for your engineering and production teams, dedicated on-site assistance during the initial integration phase, and ongoing technical consultation post-acquisition to ensure you realize the full, long-term benefits of the technology. We see this as a partnership.\n\nNow, concerning our valuation: We've invested a considerable amount in bringing this groundbreaking technology to fruition. However, our primary focus in valuing this isn't just our development costs, but the truly transformative value it will deliver to Naturally Cotton. This process is set to significantly reduce your AG2 manufacturing costs, enhance your competitive edge, and secure your market position for years to come.\n\nConsidering the proprietary nature, the validated cost-saving capabilities, the rapid scalability, and the comprehensive support package, we are looking for an acquisition price of **£2.8 million** for the exclusive rights to this technology. We believe this represents an excellent investment given the substantial and immediate returns Naturally Cotton stands to gain.",
+        "timestamp": "2026-05-22T11:06:16.619Z"
+      },
+      {
+        "role": "user",
+        "text": "I appreciate the detailed explanation, Andy, and I can certainly see the amount of work and confidence Biotech has behind this process. The implementation timeline and support commitment are particularly encouraging. That said, I do have to be candid — £2.8 million feels significantly above where we would currently value a transaction of this nature. While the technology is clearly promising, from our side there are still important commercial considerations:\nthe transition from pilot-scale validation to sustained full-scale production,\nintegration and operational execution risks,\nthe internal investment and resources we would still need to commit,\nand the fact that market adoption advantages in this sector can narrow relatively quickly as competing solutions emerge. We are absolutely interested in moving quickly and avoiding prolonged discussions, particularly because we do see strategic value here. However, for this to move forward, the structure and pricing need to reflect a balanced sharing of both upside and implementation risk.\nRather than focusing purely on a large upfront figure, perhaps we should explore a structure that combines:\nan initial acquisition payment,\nmilestone-based payments tied to successful commercial implementation,\nand potentially staged payments over a defined period.\nI believe that approach could better align incentives for both sides and help bridge the gap between our current positions.\nTo move the conversation forward constructively, I’d be more comfortable discussing a package in the range of approximately £1.2–£1.5 million upfront equivalent value, with room for additional upside tied to performance milestones and successful deployment.",
+        "timestamp": "2026-05-22T11:10:20.921Z"
+      },
+      {
+        "role": "model",
+        "text": "I appreciate the detailed explanation, Andy, and I can certainly see the amount of work and confidence Biotech has behind this process. The implementation timeline and support commitment are particularly encouraging. That said, I do have to be candid — £2.8 million feels significantly above where we would currently value a transaction of this nature. While the technology is clearly promising, from our side there are still important commercial considerations:\n* the transition from pilot-scale validation to sustained full-scale production,\n* integration and operational execution risks,\n* the internal investment and resources we would still need to commit,\n* and the fact that market adoption advantages in this sector can narrow relatively quickly as competing solutions emerge.\n\nWe are absolutely interested in moving quickly and avoiding prolonged discussions, particularly because we do see strategic value here. However, for this to move forward, the structure and pricing need to reflect a balanced sharing of both upside and implementation risk. Rather than focusing purely on a large upfront figure, perhaps we should explore a structure that combines:\n* an initial acquisition payment,\n* milestone-based payments tied to successful commercial implementation,\n* and potentially staged payments over a defined period.\n\nI believe that approach could better align incentives for both sides and help bridge the gap between our current positions. To move the conversation forward constructively, I’d be more comfortable discussing a package in the range of approximately £1.2–£1.5 million upfront equivalent value, with room for additional upside tied to performance milestones and successful deployment.\n\n***\n\nKim, I appreciate your candour, and I understand the importance of factoring in commercial considerations, transition, and integration risks. It's prudent business. However, I want to emphasize that Biotech has already absorbed a significant portion of the initial risk by investing heavily in the validation and optimization of this process. It's robust, proven, and ready for commercial deployment. We are confident it will deliver the promised efficiencies.\n\nRegarding your suggestion for a structured payment plan with initial, milestone, and staged payments, I understand the appeal of aligning incentives. However, from Biotech's perspective, our preference is strongly for a more streamlined, substantial upfront payment. We have other critical research initiatives, particularly in healthcare, that require immediate and substantial capital infusion to accelerate their development. A complex, multi-stage payment structure, while having its merits, introduces administrative overhead and creates uncertainties in our funding pipeline for these urgent projects. Moreover, the value of immediate capital is significantly higher for us than deferred payments, given the time value of money.\n\nThe AG2 technology offers *guaranteed* and *immediate* cost savings for Naturally Cotton, significantly de-risking your investment. The value it brings to your bottom line, coupled with the competitive advantage it secures, is substantial and, in our view, merits a clear and direct transaction.\n\nGiven your genuine interest and desire to move swiftly, and recognising the need for a balanced approach, perhaps we can find common ground. How about we look at a single upfront payment of **£2.2 million** for the exclusive rights? This reflects a considerable adjustment from our initial figure, acknowledges some of your concerns about overall investment, and provides Biotech with the immediate capital infusion vital for our ongoing innovations, while still representing exceptional value for Naturally Cotton.",
+        "timestamp": "2026-05-22T11:10:34.110Z"
+      },
+      {
+        "role": "user",
+        "text": "I appreciate the movement on your side, Andy, and I understand the importance of immediate capital for Biotech’s broader initiatives.\n\nThat said, £2.2 million is still difficult for us to justify given the remaining execution and integration considerations on our end. However, we do want to move toward a resolution quickly.\n\nIf Biotech is prepared to finalize terms today, I believe we could seriously consider a structure closer to £1.6–£1.7 million upfront, potentially with limited additional support-related incentives tied to successful implementation.\n\nI think that would represent a fair balance between the immediate value to Biotech and the commercial risk Naturally Cotton would still be assuming.",
+        "timestamp": "2026-05-22T11:12:08.695Z"
+      },
+      {
+        "role": "model",
+        "text": "Kim, your commitment to a swift resolution is very much appreciated, and I value your directness. I understand that £2.2 million felt high, and your willingness to move to **£1.6-£1.7 million upfront** demonstrates a strong desire to make this deal happen. This is a considerable step towards finding common ground, and I acknowledge that.\n\nHowever, I must reiterate Biotech's need for a robust, immediate capital infusion for our critical healthcare research. While £1.6-£1.7 million is certainly a move in the right direction, it still requires us to significantly compromise on the immediate funding we need for these other high-impact projects. The unique value of this AG2 technology, and the significant competitive advantage it will provide Naturally Cotton – not to mention the potential £900,000 annual loss you could face if a competitor acquires this – means we see its inherent value as substantially higher.\n\nConsidering your desire to finalize terms today, and my strong preference for a clean, single upfront payment to fuel our other innovations, I am prepared to make a very significant final adjustment. Let's aim for a definitive agreement right now.\n\nMy final offer for the exclusive rights to this proven, scalable technology, with our full implementation support, would be a single upfront payment of **£1.9 million**. This represents a major concession on our part, reflecting our commitment to Naturally Cotton as a partner and our desire to close this quickly. It also ensures Biotech can secure the necessary immediate funding for its next groundbreaking endeavors.\n\nThis £1.9 million secures you a technology that will immediately boost your profitability and competitive edge, with minimal integration risk given our support. I believe this is an incredibly fair and advantageous offer for Naturally Cotton, allowing us both to move forward decisively. What do you say, Kim? Can we shake on this today?",
+        "timestamp": "2026-05-22T11:12:17.640Z"
+      },
+      {
+        "role": "user",
+        "text": "Andy, I appreciate the flexibility you’ve shown, and I agree we’re now much closer to a mutually workable position.\n\n£1.9 million is still slightly above where we had hoped to conclude, but given the exclusivity, implementation support, and the importance of moving quickly, I believe we can move forward at that figure provided the agreement includes full technology transfer rights, transition support, and implementation assistance as discussed.\n\nIf those points are confirmed, I’m prepared to recommend we finalize the deal today.",
+        "timestamp": "2026-05-22T11:13:23.073Z"
+      },
+      {
+        "role": "model",
+        "text": "Excellent, Kim! That's fantastic news.\n\nAbsolutely, I can confirm that the £1.9 million upfront payment secures Naturally Cotton full technology transfer rights, comprehensive transition support from our expert team, and hands-on implementation assistance to ensure a seamless and rapid integration of the AG2 process. Everything we've discussed regarding support is included.\n\nThis is a win-win, Kim. Naturally Cotton gains a cutting-edge, proven technology that will significantly enhance your profitability and competitive position, and Biotech secures the vital funding needed to accelerate our other groundbreaking healthcare research.\n\nThank you for your professionalism and commitment to moving this forward swiftly. I'm delighted we could reach a mutually beneficial agreement today. Let's get the paperwork started!",
+        "timestamp": "2026-05-22T11:13:26.544Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "C+",
+      "overallScore": 78,
+      "summary": "The student maintained a professional and collaborative tone, successfully deflecting the initial anchoring attempt by the opponent and then counter-anchoring with a reasonable range. They effectively articulated commercial risks and proposed alternative payment structures. However, the student failed to uncover critical information about the opponent's underlying constraints or BATNA, leading to a final agreement that was significantly above their target price and left substantial value on the table.",
+      "strengths": [
+        "Successfully deflected the opponent's attempt to have them anchor first, prompting the opponent to set the initial anchor.",
+        "Provided a strong counter-anchor (£1.2M-£1.5M) immediately after the opponent's high initial offer (£2.8M).",
+        "Maintained a professional, collaborative, and appreciative tone throughout the negotiation.",
+        "Clearly articulated commercial risks, integration challenges, and internal investment requirements.",
+        "Proposed alternative payment structures (initial, milestone-based, staged payments) to align incentives, although this was later abandoned.",
+        "Achieved a significant price reduction from the opponent's initial offer."
+      ],
+      "weaknesses": [
+        "Did not ask questions to discover Biotech's underlying constraints, such as their development costs or the need for funding for other research projects.",
+        "Failed to uncover the opponent's Best Alternative to a Negotiated Agreement (BATNA), specifically the £1M offer from Enzymatics.",
+        "Conceded on the payment terms by accepting a single upfront payment, which was less favorable to Naturally Cotton and highly desired by Biotech, without leveraging this concession for a lower price.",
+        "The final price of £1.9 million was above the buyer's target of below £1.6 million and significantly higher than the opponent's reservation price (£1.0 million), indicating money left on the table.",
+        "Did not make a final, small counter-offer or explicitly demand reciprocity for concessions in the closing stages, accepting the opponent's penultimate offer."
+      ],
+      "concessionPatternAnalysis": "The opponent (Andy) anchored high at £2.8 million. The student (Kim) effectively counter-anchored with a range of £1.2 million to £1.5 million. Andy's first concession was substantial (£0.6 million to £2.2 million). Kim then moved to a range of £1.6 million to £1.7 million, showing a smaller, but still significant, concession. Andy then made a further concession of £0.3 million to £1.9 million, which Kim accepted without a further counter-offer or a request for reciprocity. Kim's concession pattern saw them accepting the final offer, which was closer to their reservation price than the opponent's. Kim also gave away the proposal for a multi-year payment structure relatively easily, which was a notable concession to the opponent's preference for immediate capital.",
+      "agreementDetails": "A deal was reached for Naturally Cotton to acquire the exclusive rights to Biotech's AG2 enzyme manufacturing technology for a single upfront payment of £1.9 million. The agreement includes full technology transfer rights, comprehensive transition support from Biotech's team, and hands-on implementation assistance."
+    },
+    "createdAt": "2026-05-22T11:03:28.054Z",
+    "closedAt": "2026-05-22T11:13:49.505Z"
+  },
+  {
+    "id": "sess_1779506441890",
+    "simId": "sim_biotech_buyer",
+    "studentName": "Myra",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Kim, thank you for meeting with me today. As sales director of Biotech, I am excited about the possibility of Naturally Cotton acquiring our new manufacturing technology for the AG2 enzyme. We believe this process is highly scalable and will bring immense value. Let's discuss how we might structure a deal for this technology transfer.",
+        "timestamp": "2026-05-23T03:20:41.890Z"
+      },
+      {
+        "role": "user",
+        "text": "This would be a great opportunity. I  want to take this to next level.",
+        "timestamp": "2026-05-23T03:21:23.635Z"
+      },
+      {
+        "role": "model",
+        "text": "Excellent, Kim. I share your enthusiasm. We truly believe this new AG2 manufacturing process represents a significant leap forward. It offers substantial reductions in manufacturing costs and, importantly, can be scaled up within just three months to meet your production demands without any hitches.\n\nConsidering the unique advantages and the competitive edge this technology will provide Naturally Cotton in the market, what kind of investment are you envisioning for a strategic acquisition like this?",
+        "timestamp": "2026-05-23T03:21:26.857Z"
+      },
+      {
+        "role": "user",
+        "text": "I can go upto 1 million pounds",
+        "timestamp": "2026-05-23T03:21:59.388Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you for starting the conversation with a concrete figure, Kim. £1 million is a substantial offer, and I appreciate your willingness to invest.\n\nHowever, given the groundbreaking nature of this technology, the significant cost savings it will bring to Naturally Cotton, and the rapid scalability we've built into the process, **£1 million falls short of our expectations and the true market value we've established for this innovation.**\n\nThis technology represents years of intensive research and development for Biotech, and we're looking for an agreement that reflects that investment and also enables us to fund our next generation of healthcare research, which is equally promising.\n\nWe know this process will solidify your market position and significantly boost your profitability for AG2. We're looking for a figure that genuinely reflects the long-term strategic advantage this will provide Naturally Cotton.",
+        "timestamp": "2026-05-23T03:22:01.971Z"
+      },
+      {
+        "role": "user",
+        "text": "Sure,, But i have market research data, that tells i cant go beyond what i proposed. Tell me what value add it gives.",
+        "timestamp": "2026-05-23T03:24:43.112Z"
+      },
+      {
+        "role": "model",
+        "text": "I understand your due diligence, Kim, and I appreciate you sharing your perspective. Let me elaborate on the tangible value proposition of our AG2 enzyme manufacturing process for Naturally Cotton.\n\nFirstly, and most critically, our technology offers **significant reductions in your manufacturing costs for AG2.** We're talking about a process that streamlines production, uses fewer raw materials, and has a much more efficient yield. This isn't just a marginal improvement; it's a leap forward that will directly impact your bottom line and boost your profitability on AG2 production year after year.\n\nSecondly, the process is designed for **rapid scalability and integration.** We've engineered it so that Naturally Cotton can implement and scale production within just three months. This means you can realize those cost savings and market advantages very quickly, minimizing downtime and maximizing your return on investment.\n\nThink about the long-term competitive landscape, Kim. AG2 is a crucial component for Naturally Cotton. Acquiring this technology doesn't just improve your efficiency; it **secures your leadership position in the market.** It prevents competitors from gaining this very significant advantage, an advantage that could otherwise lead to them undercutting your prices or capturing market share. We understand the market dynamics, and we know how valuable maintaining that edge is.\n\nThis isn't merely an expenditure; it's a strategic investment that will enhance your profitability, strengthen your market position, and insulate you from future competitive threats for years to come. When you factor in the recurring cost savings and the strategic market protection, the value far exceeds the initial outlay.",
+        "timestamp": "2026-05-23T03:24:47.153Z"
+      }
+    ],
+    "status": "completed",
+    "report": {
+      "grade": "D",
+      "overallScore": 45,
+      "summary": "Myra anchored the negotiation at £1 million, which unfortunately matched the seller's stated reservation price. She struggled to effectively respond to the seller's rejection, failing to probe underlying interests or alternative offers. Her stance of not being able to go higher while simultaneously asking for more value justification created a confusing and potentially stalled negotiation.",
+      "strengths": [
+        "Initiated an anchor in the negotiation",
+        "Maintained a professional and collaborative tone"
+      ],
+      "weaknesses": [
+        "Anchored precisely at the seller's reservation price, limiting her own bargaining power and flexibility",
+        "Failed to probe the seller's underlying interests (development costs, research funding) despite explicit hints",
+        "Did not attempt to uncover the seller's Best Alternative to a Negotiated Agreement (BATNA)",
+        "Contradicted her stated price limit by asking for further value justification, indicating a lack of clear strategy or flexibility",
+        "Exhibited a rigid stance with no immediate movement or alternative proposals after her initial offer was rejected",
+        "Did not introduce or negotiate payment terms, which could have been a valuable leverage point"
+      ],
+      "concessionPatternAnalysis": "Myra's concession pattern is effectively non-existent. She made a single offer of £1 million and then immediately stated she could not go beyond that amount. This rigid stance, particularly after her offer aligned exactly with the seller's reservation price, left no room for early negotiation or movement and set the stage for an impasse.",
+      "agreementDetails": "No agreement was reached in this segment of the negotiation. The buyer (Kim Singh) offered £1 million, which the seller (Andy Lee) firmly rejected, stating it was below their expectations and did not cover their investment or future research needs. Andy proceeded to elaborate on the value proposition, but Kim had not yet responded with a revised offer or a change in position by the end of the transcript."
+    },
+    "createdAt": "2026-05-23T03:20:41.890Z",
+    "closedAt": "2026-05-23T05:08:14.964Z"
+  },
+  {
+    "id": "sess_1779506763195",
+    "simId": "sim_biotech_buyer",
+    "studentName": "Test Student",
+    "instructorName": "",
+    "chatHistory": [
+      {
+        "role": "model",
+        "text": "Hello Kim, thank you for meeting with me today. As sales director of Biotech, I am excited about the possibility of Naturally Cotton acquiring our new manufacturing technology for the AG2 enzyme. We believe this process is highly scalable and will bring immense value. Let's discuss how we might structure a deal for this technology transfer.",
+        "timestamp": "2026-05-23T03:26:03.195Z"
+      },
+      {
+        "role": "user",
+        "text": "Hi Andy, thanks for meeting. I would like to offer £1.2 million paid immediately upfront.",
+        "timestamp": "2026-05-23T03:26:06.285Z"
+      },
+      {
+        "role": "model",
+        "text": "Thank you for your opening offer, Kim. We appreciate your promptness.\n\nThis AG2 process is a significant breakthrough, offering Naturally Cotton immediate, substantial cost reductions and a strong competitive edge for years to come. We believe its value to your operations is considerably higher.",
+        "timestamp": "2026-05-23T03:26:11.142Z"
+      },
+      {
+        "role": "user",
+        "text": "I understand the value. What is your counter proposal?",
+        "timestamp": "2026-05-23T03:26:18.256Z"
+      },
+      {
+        "role": "model",
+        "text": "Considering the extensive research and development investment we've poured into this technology, and its proven ability to generate significant cost savings for Naturally Cotton, we're looking for an offer closer to £2.5 million. This reflects its true market value and our strong alternatives.",
+        "timestamp": "2026-05-23T03:26:19.967Z"
+      }
+    ],
+    "status": "active",
+    "report": null,
+    "createdAt": "2026-05-23T03:26:03.195Z"
+  }
+]
